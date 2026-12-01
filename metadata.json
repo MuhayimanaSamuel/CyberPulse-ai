@@ -1,0 +1,6 @@
+{
+  "name": "CyberPulse AI — Security Analytics & Threat Triage Platform",
+  "description": "Production-grade cybersecurity telemetry platform featuring statistical Z-score anomaly detection, pure SVG threat visualizations, and CISO remediation triage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
